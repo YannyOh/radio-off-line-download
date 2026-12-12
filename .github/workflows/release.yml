@@ -1,0 +1,24 @@
+name: Publish the setup
+on:
+  push:
+    paths: ["setup/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Release the setup in setup/ as version setup/VERSION
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          v=$(tr -d ' \r\n' < setup/VERSION); tag=v$v
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" setup/RadioOffLine-Setup.exe --clobber
+          else
+            printf '%s\n' "**RADIO OFF LINE $v** for Windows 10 and 11." "" \
+              "Download **RadioOffLine-Setup.exe** below and run it. See the [README](https://github.com/${GITHUB_REPOSITORY}#how-to-install) for the steps." "" \
+              "Windows may warn about a new, unsigned program: choose **More info → Run anyway**." > notes.md
+            gh release create "$tag" setup/RadioOffLine-Setup.exe --title "RADIO OFF LINE $v" --notes-file notes.md --latest
+          fi
