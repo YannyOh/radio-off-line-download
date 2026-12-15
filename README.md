@@ -12,6 +12,9 @@ Every station is always on air, mid-broadcast at the spot that matches the clock
 
 **[RadioOffLine-Setup.exe](../../releases/latest/download/RadioOffLine-Setup.exe)** (about 28 MB, Windows 10 and 11). Older versions are on the [Releases](../../releases) page.
 
+
+For offline: Feel free to use the files in this source: https://mega.nz/folder/CnpCGZYZ#7h6N93zfdQL0g1HXtz7Gfg
+
 ## What you get
 
 - **25 stations from 9 games:** GTA IV, V, VI, Vice City and San Andreas; Fallout 4, 76 and New Vegas; Cyberpunk 2077.
