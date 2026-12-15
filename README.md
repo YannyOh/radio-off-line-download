@@ -6,6 +6,8 @@
 
 Every station is always on air, mid-broadcast at the spot that matches the clock, the same moment in every country. Tune in and you land in whatever is playing, with the song's name on the screen. Once the audio is on your PC, it plays without internet. Stations you don't have stream from their YouTube uploads instead.
 
+> ⚠️ **Not family friendly.** The stations are the games' own broadcasts, and GTA's radio especially is full of explicit lyrics, swearing, crude jokes and adult themes in its DJ talk and adverts. Intended for adults (17+ / 18+, like the games themselves).
+
 ## ⬇ Download
 
 **[RadioOffLine-Setup.exe](../../releases/latest/download/RadioOffLine-Setup.exe)** (about 28 MB, Windows 10 and 11). Older versions are on the [Releases](../../releases) page.
